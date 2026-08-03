@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Phishing Detector</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Phishing Email Detector</h1>
+
+    <input
+        id="subject"
+        placeholder="Subject">
+
+    <textarea
+        id="email"
+        placeholder="Paste or write an email here..."></textarea>
+
+    <button onclick="analyzeEmail()">
+    Analyze Email
+</button>
+
+</div>
+
+</body>
+
+</html>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
